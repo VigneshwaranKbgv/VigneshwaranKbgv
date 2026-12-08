@@ -19,7 +19,6 @@ I build reliable backend services and put AI to work inside them, with a human a
 
 - 🔧 Software Engineer II: ML inference services, auto-healing, real-time positioning
 - 💳 Previously a backend engineer: fueling voucher platform with UPI, wallet and card payments
-- 🔭 Currently building a **Secure Enterprise Knowledge Assistant** (Spring Boot + FastAPI + vector DB) and sharpening data structures and system design
 
 ---
 
