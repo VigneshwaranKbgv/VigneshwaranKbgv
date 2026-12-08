@@ -17,7 +17,7 @@
 
 I build reliable backend services and put AI to work inside them, with a human always in the loop.
 
-- 🔧 Software Engineer II: ML inference services, auto-healing, real-time positioning
+- 🔧 Software Engineer II: co-deployed an edge-to-cloud platform on AWS (EC2, RDS, SSM, CloudWatch); ML inference services, auto-healing, real-time positioning
 - 💳 Previously a backend engineer: fueling voucher platform with UPI, wallet and card payments
 
 ---
